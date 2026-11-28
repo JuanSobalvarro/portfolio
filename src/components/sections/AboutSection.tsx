@@ -1,6 +1,6 @@
 import React from 'react';
 import Section from './Section';
-import Face from '@/components/Face';
+// import Face from '@/components/Face';
 import { OWNER, PORTFOLIO_CONTENT, SKILLS } from '@/constants';
 
 export default function AboutSection(): React.JSX.Element {
