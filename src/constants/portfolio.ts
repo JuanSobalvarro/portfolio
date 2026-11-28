@@ -10,7 +10,9 @@ export const PORTFOLIO_CONTENT: PortfolioContent = {
   bio: OWNER.role,
   specialization: 'ROBOTICS · EMBEDDED SYSTEMS · HIGH-PERFORMANCE SOFTWARE',
   message:
-    'I design and build high-performance systems at the intersection of robotics, embedded systems, and software architecture. My work focuses on real-time communication, efficient computation, and reliability, from low-level C++ robotic control to scalable backend systems. I follow engineering standards such as IEEE 830-1998, UML-based design, Agile methodologies, and clean coding practices to deliver robust and maintainable solutions.',
+    `I design and build high-performance software for robotics, embedded systems, and backend services. My work ranges from low-level robot control in C++ to designing REST APIs in Python. I focus on real-time communication, efficient computation, and reliability. I use IEEE 830-1998 to document requirements, UML to model system behavior, and Agile practices to guide development.
+    Astronomy has fascinated me since childhood. At university, one of the first ways I explored that interest was by writing a simulator to see how two bodies move under their mutual gravitational attraction. Later, during my astrophysics research internship at CENCA Bridge, I used Python and observations from NASA's TESS mission to study the central star of the planetary nebula Sh 2-71. I learned to extract a light curve from telescope images, correct for instrumental effects, and use non-parametric methods to investigate whether changes in the star's brightness repeat over time.
+    That experience drew me toward astroinformatics, where I can use software and statistics to investigate astronomical observations. I'm also interested in aerospace informatics, particularly how spacecraft process sensor data onboard and how real-time software supports autonomous space robotics.`,
   ctaText: 'Explore My Work',
 };
 
@@ -26,6 +28,12 @@ export const SECTIONS = [
     label: 'Projects',
     description: 'Things I have built',
     order: 3,
+  },
+  {
+    id: 'poster',
+    label: 'Poster',
+    description: 'Research investigation poster',
+    order: 2,
   },
   {
     id: 'contact',
@@ -438,7 +446,7 @@ export const SKILLS: SkillCategory[] = [
     name: 'Languages',
     color: 'text-blue-400',
     skills: [
-      { id: 'python', name: 'Python (clean architecture, APIs)', category: 'language', proficiency: 'advanced' },
+      { id: 'python', name: 'Python (scientific computing, APIs)', category: 'language', proficiency: 'advanced' },
       { id: 'cpp', name: 'C/C++ (systems, memory, performance)', category: 'language', proficiency: 'intermediate' },
       { id: 'ts', name: 'TypeScript', category: 'language', proficiency: 'intermediate' },
       { id: 'bash', name: 'Bash Scripting', category: 'language', proficiency: 'intermediate' },
@@ -446,16 +454,29 @@ export const SKILLS: SkillCategory[] = [
     ],
   },
   {
-    id: 'frameworks',
-    name: 'Frameworks & Libraries',
-    color: 'text-purple-400',
+    id: 'astroinformatics',
+    name: 'Astroinformatics & Scientific Computing',
+    color: 'text-cyan-400',
     skills: [
-      { id: 'django', name: 'Django / DRF (REST APIs)', category: 'framework', proficiency: 'advanced' },
-      { id: 'qt', name: 'Qt / PySide6', category: 'framework', proficiency: 'intermediate' },
-      { id: 'react', name: 'React / Vite', category: 'framework', proficiency: 'intermediate' },
-      { id: 'platformio', name: 'PlatformIO (MCU development)', category: 'framework', proficiency: 'intermediate' },
+      { id: 'tess-photometry', name: 'TESS photometry & light-curve extraction', category: 'tool', proficiency: 'intermediate' },
+      { id: 'detrending', name: 'Light-curve detrending', category: 'tool', proficiency: 'intermediate' },
+      { id: 'period-search', name: 'Period searches (PDM, string length)', category: 'tool', proficiency: 'intermediate' },
+      { id: 'astropy', name: 'Astropy (FITS, coordinates, units)', category: 'framework', proficiency: 'intermediate' },
+      { id: 'lightkurve', name: 'Lightkurve', category: 'framework', proficiency: 'intermediate' },
+      { id: 'pyastronomy', name: 'PyAstronomy', category: 'framework', proficiency: 'intermediate' },
     ],
   },
+  // {
+  //   id: 'frameworks',
+  //   name: 'Frameworks & Libraries',
+  //   color: 'text-purple-400',
+  //   skills: [
+  //     { id: 'django', name: 'Django / DRF (REST APIs)', category: 'framework', proficiency: 'advanced' },
+  //     { id: 'qt', name: 'Qt / PySide6', category: 'framework', proficiency: 'intermediate' },
+  //     { id: 'react', name: 'React / Vite', category: 'framework', proficiency: 'intermediate' },
+  //     { id: 'platformio', name: 'PlatformIO (MCU development)', category: 'framework', proficiency: 'intermediate' },
+  //   ],
+  // },
   {
     id: 'tools',
     name: 'Tools & Infrastructure',

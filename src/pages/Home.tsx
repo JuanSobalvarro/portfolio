@@ -5,6 +5,7 @@ import {
   AboutSection,
   ContactSection,
   // ExperienceSection,
+  PosterSection,
   ProjectsSection,
 } from '@/components/sections';
 import type { SectionId } from '@/types';
@@ -15,6 +16,7 @@ function Home(): React.JSX.Element {
   const renderSection = () => {
     switch (active) {
       case 'about': return <AboutSection />;
+      case 'poster': return <PosterSection />;
       case 'projects': return <ProjectsSection />;
       case 'contact': return <ContactSection />;
       default: return <AboutSection />;

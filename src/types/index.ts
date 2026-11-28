@@ -12,7 +12,7 @@ export type TechCategory =
   | 'database'
   | 'platform';
 
-export type SectionId = 'about' | 'experience' | 'projects' | 'contact';
+export type SectionId = 'about' | 'experience' | 'poster' | 'projects' | 'contact';
 
 export interface Section {
   id: SectionId;

@@ -13,7 +13,12 @@ export default function AboutSection(): React.JSX.Element {
             <div className="absolute -inset-4 bg-white/30 blur-3xl rounded-full opacity-30 group-hover:opacity-50 transition-opacity duration-700" />
             
             <div className="relative rounded-2xl border border-white/5 bg-black/20 p-4 backdrop-blur-sm">
-              <Face className="h-auto w-full filter grayscale brightness-110 contrast-110" color="white" />
+              {/* <Face className="h-auto w-full filter grayscale brightness-110 contrast-110" color="white" /> */}
+              <img 
+                src="/fotoperfil.jpg"
+                alt="Juan Sobalvarro"
+                className="w-full rounded-xl"
+              />
             </div>
           </div>
         </div>
